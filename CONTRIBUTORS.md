@@ -6,6 +6,7 @@ Thank you so much to everyone who helped make this list better!
 - [Profundis](https://github.com/profundis-io)
 - [eyal-gabay](https://github.com/eyal-gabay)
 - [Curtis-Thomas](https://github.com/Curtis-Thomas)
+- [founden-bot](https://github.com/founden-bot)
 
 _Add your name and GitHub profile link here:_
 
